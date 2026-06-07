@@ -1,5 +1,5 @@
 import os
-import optuna
+import Optuna
 import mlflow
 import joblib
 import pandas as pd
@@ -16,7 +16,7 @@ from mlflow.models.signature import infer_signature
 
 import warnings
 warnings.filterwarnings('ignore')
-optuna.logging.set_verbosity(optuna.logging.WARNING)
+Optuna.logging.set_verbosity(Optuna.logging.WARNING)
 
 data = joblib.load('prepared_data.pkl')
 
@@ -56,7 +56,7 @@ def objective_lr(trial):
         mlflow.log_metric("roc_auc", round(auc, 4))
     return auc
 
-study_lr = optuna.create_study(direction='maximize', study_name='logistic_regression')
+study_lr = Optuna.create_study(direction='maximize', study_name='logistic_regression')
 
 with mlflow.start_run(run_name="LogisticRegression_optuna"):
     study_lr.optimize(objective_lr, n_trials=30)
@@ -92,7 +92,7 @@ def objective_dt(trial):
         mlflow.log_metric("roc_auc", round(auc, 4))
     return auc
 
-study_dt = optuna.create_study(direction='maximize', study_name='decision_tree')
+study_dt = Optuna.create_study(direction='maximize', study_name='decision_tree')
 
 with mlflow.start_run(run_name="DecisionTree_optuna"):
     study_dt.optimize(objective_dt, n_trials=30)
@@ -127,7 +127,7 @@ def objective_knn(trial):
         mlflow.log_metric("roc_auc", round(auc, 4))
     return auc
 
-study_knn = optuna.create_study(direction='maximize', study_name='knn')
+study_knn = Optuna.create_study(direction='maximize', study_name='knn')
 
 with mlflow.start_run(run_name="KNN_optuna"):
     study_knn.optimize(objective_knn, n_trials=30)
@@ -167,7 +167,7 @@ def objective_xgb(trial):
         mlflow.log_metric("roc_auc", round(auc, 4))
     return auc
 
-study_xgb = optuna.create_study(direction='maximize', study_name='xgboost')
+study_xgb = Optuna.create_study(direction='maximize', study_name='xgboost')
 
 with mlflow.start_run(run_name="XGBoost_optuna"):
     study_xgb.optimize(objective_xgb, n_trials=30)
@@ -209,7 +209,7 @@ def objective_rf(trial):
         mlflow.log_metric("roc_auc", round(auc, 4))
     return auc
 
-study_rf = optuna.create_study(direction='maximize', study_name='random_forest')
+study_rf = Optuna.create_study(direction='maximize', study_name='random_forest')
 
 with mlflow.start_run(run_name="RandomForest_optuna"):
     study_rf.optimize(objective_rf, n_trials=30)
