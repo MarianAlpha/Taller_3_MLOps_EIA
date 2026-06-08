@@ -122,7 +122,7 @@ La Precision baja (≈18%) es esperada y aceptable dado el desbalance real del n
 
 Ordenadas por |coeficiente| en la Regresión Logística:
 
-| Variable | |Coeficiente| | Interpretación |
+| Variable |Coeficiente| Interpretación |
 |---|---|---|
 | `borrowing_dependency` | 1.028 | Mayor dependencia de deuda externa → mayor riesgo |
 | `networth_to_assets` | 0.738 | Menor patrimonio relativo → mayor riesgo |
