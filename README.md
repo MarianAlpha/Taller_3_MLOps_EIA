@@ -96,9 +96,9 @@ Se entrenaron 5 modelos con búsqueda de hiperparámetros usando **Optuna** (30 
 
 | Modelo | Tipo | AUC-ROC | Recall clase 1 | Precision clase 1 | F1 |
 |---|---|---|---|---|---|
-| **Logistic Regression** | Lineal | **0.935** | **0.886** | 0.187 | 0.308 |
+| **Logistic Regression ✅** | Lineal | **0.935** | **0.886** | 0.187 | 0.308 |
 | XGBoost | Ensamble (boosting) | 0.929 | 0.864 | 0.180 | 0.298 |
-| Random Forest ✅ | Ensamble (bagging) | 0.925 | 0.705 | 0.256 | 0.376 |
+| Random Forest | Ensamble (bagging) | 0.925 | 0.705 | 0.256 | 0.376 |
 | Decision Tree | Árbol | 0.915 | 0.864 | 0.169 | 0.283 |
 | KNN | Distancia | 0.899 | 0.795 | 0.149 | 0.251 |
 
@@ -191,7 +191,7 @@ curl -X POST "http://54.90.108.88:8000/predict" \
 
 ### Swagger UI
 
-Disponible en: `http://54.90.108.88:8000/docs` {Ip dinamica, esta ip es la ip que tenia al momentod el desarrollo}
+Disponible en: `http://54.90.108.88:8000/docs`
 
 ---
 
