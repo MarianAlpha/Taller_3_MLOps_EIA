@@ -31,7 +31,7 @@
 
 ## Punto 2 — Entendimiento de los Datos
 
-**Notebook:** `taller3_01_eda.ipynb`
+**Notebook:** `taller3.ipynb`
 
 - 6.819 empresas taiwanesas, 95 variables financieras, target binario `bankrupt`
 - Desbalance severo: 96.77% solventes vs 3.23% en quiebra (ratio 30:1)
