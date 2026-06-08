@@ -9,15 +9,11 @@
 ## Estructura del repositorio
 
 ```
-├── taller3_01_eda.ipynb              # Puntos 1 y 2: Business Understanding + EDA
-├── taller3_03_preparacion.ipynb      # Punto 3: Preparación de datos
-├── taller3_04_modelacion.ipynb       # Punto 4: Modelación (referencia)
-├── 1_experiments.py                  # Punto 4: Experimento baseline con MLflow
-├── 2_optuna.py                       # Punto 4: 5 modelos + Optuna + MLflow
-├── 3_pipeline.py                     # Punto 6: Construcción del pipeline final
-├── 4_pipeline_save.py                # Punto 6: Guardado del pipeline desde MLflow
-├── 5_pipeline_use.py                 # Punto 6: Uso del pipeline + curl ejemplo
+├── Taller3.ipynb                     # Puntos 1, 2, 3, 4, 5, 6
+├── Optuna.py                         # Punto 4: 5 modelos + Optuna + MLflow
 ├── main.py                           # Punto 6: API FastAPI
+├── requierements.txt                 # Librerias necesarias 
+├── taller3_srv.service               # Punto 6: Servicio
 ├── prepared_data.pkl                 # Datos procesados (generado por notebook 3)
 ├── best_model.pkl                    # Mejor modelo serializado (generado por 2_optuna.py)
 └── README.md
@@ -49,7 +45,7 @@
 
 ## Punto 3 — Preparación de Datos
 
-**Notebook:** `taller3_03_preparacion.ipynb`
+**Notebook:** `Taller3.ipynb`
 
 ### Transformaciones más usadas en esta etapa
 
@@ -89,7 +85,7 @@
 
 ## Punto 4 — Modelación
 
-**Scripts:** `1_experiments.py`, `2_optuna.py`  
+**Scripts:** `Optuna.py`  
 **Tracking:** MLflow — experimento `Bankruptcy Prediction`
 
 Se entrenaron 5 modelos con búsqueda de hiperparámetros usando **Optuna** (30 trials por modelo) y tracking completo en **MLflow** con runs anidados:
@@ -144,7 +140,7 @@ Sí, como **sistema de priorización**, no como decisión automática. El modelo
 
 ## Punto 6 — Despliegue
 
-**Scripts:** `3_pipeline.py`, `4_pipeline_save.py`, `5_pipeline_use.py`, `main.py`
+**Scripts:** `main.py`, `taller3_srv.service`
 
 ### Pipeline
 

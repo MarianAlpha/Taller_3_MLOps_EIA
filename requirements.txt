@@ -8,4 +8,4 @@ fastapi==0.115.5
 joblib==1.4.2
 pandas==2.2.3
 uvicorn==0.32.0
-
+scikit-learn==1.8.0
